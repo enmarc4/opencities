@@ -2,6 +2,16 @@
 
 [Branca amb els canvis](https://github.com/enmarc4/opencities/tree/bcn-poble-sec-sant-antoni) · [Fonts i mètode](../places/es/barcelona/SOURCES.md) · [Plànol ampliable](planol.svg)
 
+**[Descarrega el visor 3D en format ZIP, 6,4 MB](https://github.com/enmarc4/opencities/raw/refs/heads/bcn-poble-sec-sant-antoni-preview/mostra/visor.zip)** · [Fitxer al GitHub](visor.zip)
+
+Descomprimeix el ZIP i obre `visor.html` amb un navegador actual. No cal instal·lar res. Les vistes, el plànol i la geometria són dins el fitxer. Els enllaços a les fonts i a les fitxes del GitHub sí que requereixen connexió.
+
+- **Compara** arrossegant la línia entre el mapa anterior i la proposta.
+- **Explora en 3D** permet girar el conjunt, acostar-t’hi i activar **Mostra l’entorn**. Amb **Recorre Salvà** i les fletxes pots passar per les 90 finques del carrer. El selector inclou els 666 edificis modificats.
+- **Plànol** obre una comparativa quan tries un número i la vista 3D quan tries una finca de color. El far de Montjuïc queda fora del retall i té un botó propi.
+
+El visor presenta la geometria de la proposta amb una il·luminació aproximada. La vista 3D omet els arbres. Les imatges fixes conserven vegetació on és visible. La velocitat d’aquest visor local no mesura la del web d’OpenCities.
+
 ## Abans i després
 
 **A l’esquerra hi ha el mapa anterior. A la dreta, la proposta.** Cada parella manté la mateixa càmera i llum. Són vistes de la geometria d’OpenCities amb ombres, vegetació i materials aproximats. A les vistes de façana hem retirat la filera del davant per veure el carrer.
