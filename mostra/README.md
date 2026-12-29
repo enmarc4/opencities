@@ -1,39 +1,117 @@
 # El Poble-sec i Sant Antoni
 
-[Canvis al mapa de Barcelona](https://github.com/enmarc4/opencities/tree/bcn-poble-sec-sant-antoni) · [Dades i fonts](../places/es/barcelona/SOURCES.md)
+[Branca amb els canvis](https://github.com/enmarc4/opencities/tree/bcn-poble-sec-sant-antoni) · [Fonts i mètode](../places/es/barcelona/SOURCES.md) · [Plànol ampliable](planol.svg)
 
-**A l’esquerra hi ha el mapa anterior. A la dreta, la proposta.** Cada parella manté la mateixa càmera i llum. Són vistes de la geometria d’OpenCities amb ombres, vegetació i materials aproximats. A les vistes de façana s’ha retirat la filera del davant per veure el carrer.
+## Abans i després
 
-## Carrer de Salvà, 13
+**A l’esquerra hi ha el mapa anterior. A la dreta, la proposta.** Cada parella manté la mateixa càmera i llum. Són vistes de la geometria d’OpenCities amb ombres, vegetació i materials aproximats. A les vistes de façana hem retirat la filera del davant per veure el carrer.
 
-Entre l’11 i el 15 faltava la finca sencera. La planta i la posició del portal consten al mapa. El cos central puja quatre nivells, les ales es queden en dos i la part del darrere en un. La cornisa, els colors i l’amplada dels buits són interpretacions senzilles.
+### 1. Carrer de Salvà, 13
 
-![Salvà 13 abans i després](salva-13.png)
+Entre l’11 i el 15 faltava la finca sencera. La planta i la posició del portal consten a OpenStreetMap. El cos central puja quatre nivells, les ales es queden en dos i la part del darrere en un. La cornisa, els colors i l’amplada dels buits són interpretacions senzilles.
 
-## Mercat de Sant Antoni
+![Carrer de Salvà, 13 abans i després](salva-13.png)
 
-Les cobertes inclinades, les lluernes i el creuer octogonal distingeixen les naus. El baluard deixa de travessar la nau com una paret de 18,5 metres.
+### 2. Mercat de Sant Antoni
+
+Les quatre naus, les lluernes i el creuer octogonal segueixen la planta. El baluard deixa de travessar la nau com una paret de 18,5 metres.
 
 ![Mercat de Sant Antoni abans i després](mercat.png)
 
-## Les Tres Xemeneies
+## On hi ha els canvis
 
-Les tres bases ocupen els llocs que indiquen les dades de planta. L’alçada de referència és de 72 metres.
+La branca modifica 467 edificis del Poble-sec i 199 de Sant Antoni. S’hi afegeixen tres models de conjunt i 29 parcel·les que no tenien edifici dibuixat ni identificador disponible. El plànol destaca una intervenció per finca. Els sis números recuperats a Salvà compten entre els 467 del barri.
+
+![Plànol amb catorze punts de referència](planol.svg)
+
+[Anar al 17 i al 19 de Salvà](salva-17-19.png) · [Anar al 20 de Salvà](salva-20.png) · [Veure el tram de dalt](salva-muntanya.png)
+
+### 3. Les Tres Xemeneies
+
+Un sol identificador correspon a tres bases. Cada xemeneia recupera la seva posició. L’alçada de referència del grup és de 72 metres.
 
 ![Les Tres Xemeneies abans i després](tres-xemeneies.png)
 
-## Església de Santa Madrona
+### 4. Santa Madrona · Tapioles
 
 La nau i l’absis segueixen la planta. El campanar queda sobre la petita planta octogonal del costat de Tapioles. L’alçada de l’agulla és aproximada.
 
-![Santa Madrona abans i després](santa-madrona.png)
+![Santa Madrona · Tapioles abans i després](santa-madrona.png)
 
-## Torres Venecianes
+### 5. Torres Venecianes
 
 Les dues torres flanquegen l’avinguda de la Reina Maria Cristina. Comparteixen l’identificador del mapa.
 
 ![Torres Venecianes abans i després](torres.png)
 
+### 6. Biblioteca Sant Antoni – Joan Oliver
+
+L’obertura de set metres d’alçada sota la biblioteca continua donant pas al jardí. El vidre i el to rovellat distingeixen les parts de l’edifici.
+
+![Biblioteca Sant Antoni – Joan Oliver abans i després](biblioteca.png)
+
+### 7. Ronda de Sant Antoni, 39 i 41
+
+Dues línies de coberta i dos ritmes d’obertures. El punt de la Fàbrica Moritz queda molt a prop de la mitgera. Hem fet servir l’adreça del 41 com a referència.
+
+![Ronda de Sant Antoni, 39 i 41 abans i després](ronda.png)
+
+### 8. Teatre Grec
+
+El banc de grades obert i l’escenari substitueixen dos blocs de 24 metres. Els catorze esglaons de la maqueta representen la graderia en conjunt.
+
+![Teatre Grec abans i després](grec.png)
+
+### 9. Palau Nacional · MNAC
+
+El volum central, la Sala Oval i les torres parteixen de la planta del conjunt. L’alçada de referència és de 58 metres. Les cúpules i les torres són aproximades.
+
+![Palau Nacional · MNAC abans i després](palau.png)
+
+### 10. Ciutat del Teatre
+
+Al voltant de la plaça de Margarida Xirgu es distingeixen les cobertes del Lliure i la nau del Mercat de les Flors.
+
+![Ciutat del Teatre abans i després](teatres.png)
+
+### 11. Carrer del Parlament
+
+Els punts de comerç de la planta baixa orienten els aparadors. Les mides dels buits i dels portals són estimades.
+
+![Carrer del Parlament abans i després](parlament.png)
+
+### 12. Carrer de Blai
+
+Obertures a peu de carrer, sense afegir negocis ni dibuixar rètols. La separació entre locals segueix els punts cartografiats.
+
+![Carrer de Blai abans i després](blai.png)
+
+### 13. Illa de l’avinguda de Mistral
+
+Els terrats i les ales interiors baixen on ho indiquen les dades de plantes. La vista permet comparar l’espai que queda a l’interior de l’illa.
+
+![Illa de l’avinguda de Mistral abans i després](illa.png)
+
+### 14. Part alta del carrer de Salvà
+
+S’hi recuperen els números 79, 81, 90, 91 i 92. A l’extrem superior del carrer es conserven les escales de la contribució anterior.
+
+![Part alta del carrer de Salvà abans i després](salva-muntanya.png)
+
+### 15. Carrer de Salvà, 17 i 19
+
+El 17 té cinc nivells al carrer. Al 19 la part alta es retira de la línia de façana. Els portals es basen en les posicions dels nodes.
+
+![Carrer de Salvà, 17 i 19 abans i després](salva-17-19.png)
+
+### 16. Carrer de Salvà, 20
+
+La casa manté sis nivells al carrer i una ala de dos al darrere. El portal i les finestres són esquemàtics.
+
+![Carrer de Salvà, 20 abans i després](salva-20.png)
+
 ---
 
-Geometria d’OpenCities i aportació d’enmarc4, MIT. Dades cartogràfiques © [col·laboradors d’OpenStreetMap](https://www.openstreetmap.org/copyright), ODbL. Dades obertes de plantes de la Dirección General del Catastro, transformades a través d’orbitaloop/barcelona-3d. No són cartografia ni informació cadastral oficial. [Fonts, estimacions i crèdits](../places/es/barcelona/SOURCES.md).
+Comparació de la [base d’OpenCities](https://github.com/william-wei-zhu/opencities/commit/e069edf69531d069ddfbcda939faa3651b82eff7) amb la [proposta](https://github.com/enmarc4/opencities/commit/7bc50ea6f8df4ce12c9f99c3335c1b2ad175da15).
+
+Geometria d’OpenCities i aportació d’enmarc4, MIT. Dades cartogràfiques © [col·laboradors d’OpenStreetMap](https://www.openstreetmap.org/copyright), ODbL. Límits de barri © Ajuntament de Barcelona, CartoBCN, via martgnz/bcn-geodata, CC BY. Dades obertes de plantes de la Dirección General del Catastro, transformades a través d’orbitaloop/barcelona-3d. No són cartografia ni informació cadastral oficial. [Fonts, estimacions i crèdits](../places/es/barcelona/SOURCES.md).
