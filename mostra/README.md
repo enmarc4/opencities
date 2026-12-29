@@ -1,6 +1,6 @@
 # El Poble-sec i Sant Antoni
 
-[Branca amb els canvis](https://github.com/enmarc4/opencities/tree/bcn-poble-sec-sant-antoni) · [Fonts i mètode](../places/es/barcelona/SOURCES.md) · [Plànol ampliable](planol.svg)
+[Branca amb els canvis](https://github.com/enmarc4/opencities/tree/bcn-poble-sec-sant-antoni) · [Fonts i mètode](../places/es/barcelona/SOURCES.md) · [Plànol ampliable](planol.svg) · [Tot el carrer de Salvà](salva-facanes.png)
 
 **[Descarrega el visor 3D en format ZIP, 6,4 MB](https://github.com/enmarc4/opencities/raw/refs/heads/bcn-poble-sec-sant-antoni-preview/mostra/visor.zip)** · [Fitxer al GitHub](visor.zip)
 
@@ -27,6 +27,14 @@ Entre l’11 i el 15 faltava la finca sencera. La planta i la posició del porta
 Les quatre naus, les lluernes i el creuer octogonal segueixen la planta. El baluard deixa de travessar la nau com una paret de 18,5 metres.
 
 ![Mercat de Sant Antoni abans i després](mercat.png)
+
+## Tot el carrer de Salvà
+
+[Amplia els alçats de les dues voreres](salva-facanes.png). A l’esquerra hi ha els senars i a la dreta, els parells. Cada tram es veu de cara, amb la mateixa escala i el pendent del mapa.
+
+Els números en vermell corresponen a les sis finques recuperades. El 23 i el 25 comparteixen edifici. Entre el 21 i el 23 es manté [un edifici ja present](https://www.openstreetmap.org/way/1276469469) sense número de Salvà identificat a les dades d’entrada. La làmina mostra els 90 edificis revisats i aquest veí com a referència.
+
+![Alçats de Salvà, amb les finques 13, 79, 81, 90, 91 i 92 destacades](salva-facanes.png)
 
 ## On hi ha els canvis
 
@@ -119,6 +127,14 @@ El 17 té cinc nivells al carrer. Al 19 la part alta es retira de la línia de f
 La casa manté sis nivells al carrer i una ala de dos al darrere. El portal i les finestres són esquemàtics.
 
 ![Carrer de Salvà, 20 abans i després](salva-20.png)
+
+## Comprovacions de la proposta
+
+Les dades de Barcelona han superat les comprovacions de lloc i de geometria del projecte executades en JavaScript. L’estimació de memòria gràfica de Barcelona passa de 205,3 a 208,2 MB. El límit del projecte és de 250 MB.
+
+En comparar el sector modificat amb la base, [la comprovació de l’escena](https://github.com/william-wei-zhu/opencities/blob/a76a30fd4db2670e23f2e6747479ad68f98f9b76/site/scripts/scene-check.mjs) ha donat sis observacions informatives, sense errors ni advertiments. Quatre corresponen a la font dins de la bassa de la plaça d’Espanya. Les altres dues indiquen que el terreny puja al peu de les Torres Venecianes i del Teatre Grec. Les grades queden per sobre del terreny. El pendent arriba a una cantonada del sòcol i al darrere de l’escenari.
+
+Queden pendents les proves completes amb Node, la revisió al web amb WebGL i la mesura del temps de càrrega d’aquesta versió.
 
 ---
 
